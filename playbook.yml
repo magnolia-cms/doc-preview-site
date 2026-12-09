@@ -17,11 +17,6 @@ content:
       branches: ['dev/6.4.12', 'dev/6.2.79', 'dev/6.3.30']
     - url: https://gitlab.magnolia-platform.com/pd/documentation/cli-docs.git
       branches: [master]
-    - url: https://gitlab.magnolia-platform.com/pd/documentation/paas-docs.git
-      branches: ['DEV-3037-i1']
-    - url: https://gitlab.magnolia-platform.com/pd/extensions/magnolia-sso.git
-      start_path: docs
-      branches: ["MGNLSSO-417-token-jwt-docs"]
     - url: https://gitlab.magnolia-platform.com/ps/incubator/incubator-module-docs.git
       branches: ["master"]
     - url: https://gitlab.magnolia-platform.com/pd/documentation/hi-magnolia.git
@@ -68,15 +63,9 @@ content:
     # - url: https://gitlab.magnolia-platform.com/ps/extensions/ui-framework-javascript.git
     #   start_path: docs
     #   branches: ['DOCU-4776-ds-jsfield-sample']
-    - url: https://gitlab.magnolia-platform.com/ps/extensions/ai/ai-accelerator.git
-      start_path: docs
-      branches: ['docs/ga']
-    - url: https://gitlab.magnolia-platform.com/ps/incubator/kameleoon-abtesting.git
-      start_path: docs
-      branches: [master]
-    - url: https://gitlab.magnolia-platform.com/ps/incubator/data-intelligence.git
-      start_path: docs
-      branches: ['docs/data-intelligence-module']
+    - url: https://gitlab.magnolia-platform.com/ps/extensions/ai/vectordb.git
+      start_paths: [docs, api]
+      branches: [develop]
     - url: https://gitlab.magnolia-platform.com/pd/modules/provenance.git
       start_path: docs
       branches: ['master']
