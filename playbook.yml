@@ -72,6 +72,12 @@ content:
     - url: https://gitlab.magnolia-platform.com/pd/extensions/ecommerce.git
       start_path: docs
       branches: ['DOCU-4751-magento-yaml-interfaces-master']
+    - url: https://gitlab.magnolia-platform.com/pd/modules/rest.git
+      start_path: docs
+      branches: ['DOCU-5176-remove-api-basepath-4.0.11']
+    - url: https://gitlab.magnolia-platform.com/pd/extensions/magnolia-sso.git
+      start_path: docs
+      branches: ["7.2.0-docs"]
 
 runtime:
   cache_dir: ./.cache/antora
